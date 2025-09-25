@@ -1,0 +1,22 @@
+CREATE TABLE UBER_RIDES (
+    RIDE_ID            VARCHAR2(50),
+    RIDER_ID           VARCHAR2(50),
+    DRIVER_ID          VARCHAR2(50),
+    REQUEST_TS         DATE,
+    PICKUP_TS          DATE,
+    DROPOFF_TS         DATE,
+    PICKUP_LAT         NUMBER(10,6),
+    PICKUP_LON         NUMBER(10,6),
+    DROPOFF_LAT        NUMBER(10,6),
+    DROPOFF_LON        NUMBER(10,6),
+    DISTANCE_KM        NUMBER(10,2),
+    DURATION_MIN       NUMBER(10,2),
+    FARE_AMOUNT        NUMBER(10,2),
+    SURGE_MULTIPLIER   NUMBER(5,2),
+    VEHICLE_TYPE       VARCHAR2(50),
+    RIDE_STATUS        VARCHAR2(50),
+    PAYMENT_TYPE       VARCHAR2(50),
+    CITY               VARCHAR2(50),
+    CANCELLATION_REASON VARCHAR2(255)
+);
+DESCRIBE uber_rides;
